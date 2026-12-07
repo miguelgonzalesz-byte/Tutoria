@@ -1,0 +1,55 @@
+﻿Anio,Departamento,Porcentaje_Escenario_Base,Porcentaje_Tendencia_Lineal,Metodo_Base,Metodo_Alternativo,Tipo
+2026,Amazonas,86.9,84.1,Persistencia del ultimo valor oficial (2025),Tendencia lineal OLS 2015-2025,Proyeccion exploratoria
+2027,Amazonas,86.9,84.6,Persistencia del ultimo valor oficial (2025),Tendencia lineal OLS 2015-2025,Proyeccion exploratoria
+2026,Áncash,65.5,49.8,Persistencia del ultimo valor oficial (2025),Tendencia lineal OLS 2015-2025,Proyeccion exploratoria
+2027,Áncash,65.5,48.1,Persistencia del ultimo valor oficial (2025),Tendencia lineal OLS 2015-2025,Proyeccion exploratoria
+2026,Apurímac,73.6,68.0,Persistencia del ultimo valor oficial (2025),Tendencia lineal OLS 2015-2025,Proyeccion exploratoria
+2027,Apurímac,73.6,66.6,Persistencia del ultimo valor oficial (2025),Tendencia lineal OLS 2015-2025,Proyeccion exploratoria
+2026,Arequipa,92.2,88.7,Persistencia del ultimo valor oficial (2025),Tendencia lineal OLS 2015-2025,Proyeccion exploratoria
+2027,Arequipa,92.2,88.3,Persistencia del ultimo valor oficial (2025),Tendencia lineal OLS 2015-2025,Proyeccion exploratoria
+2026,Ayacucho,77.6,74.8,Persistencia del ultimo valor oficial (2025),Tendencia lineal OLS 2015-2025,Proyeccion exploratoria
+2027,Ayacucho,77.6,74.7,Persistencia del ultimo valor oficial (2025),Tendencia lineal OLS 2015-2025,Proyeccion exploratoria
+2026,Cajamarca,71.8,72.6,Persistencia del ultimo valor oficial (2025),Tendencia lineal OLS 2015-2025,Proyeccion exploratoria
+2027,Cajamarca,71.8,70.8,Persistencia del ultimo valor oficial (2025),Tendencia lineal OLS 2015-2025,Proyeccion exploratoria
+2026,Cusco,91.6,91.1,Persistencia del ultimo valor oficial (2025),Tendencia lineal OLS 2015-2025,Proyeccion exploratoria
+2027,Cusco,91.6,90.9,Persistencia del ultimo valor oficial (2025),Tendencia lineal OLS 2015-2025,Proyeccion exploratoria
+2026,Huancavelica,73.9,74.9,Persistencia del ultimo valor oficial (2025),Tendencia lineal OLS 2015-2025,Proyeccion exploratoria
+2027,Huancavelica,73.9,73.3,Persistencia del ultimo valor oficial (2025),Tendencia lineal OLS 2015-2025,Proyeccion exploratoria
+2026,Huánuco,74.7,69.4,Persistencia del ultimo valor oficial (2025),Tendencia lineal OLS 2015-2025,Proyeccion exploratoria
+2027,Huánuco,74.7,68.1,Persistencia del ultimo valor oficial (2025),Tendencia lineal OLS 2015-2025,Proyeccion exploratoria
+2026,Ica,84.2,84.4,Persistencia del ultimo valor oficial (2025),Tendencia lineal OLS 2015-2025,Proyeccion exploratoria
+2027,Ica,84.2,84.6,Persistencia del ultimo valor oficial (2025),Tendencia lineal OLS 2015-2025,Proyeccion exploratoria
+2026,Junín,87.8,84.2,Persistencia del ultimo valor oficial (2025),Tendencia lineal OLS 2015-2025,Proyeccion exploratoria
+2027,Junín,87.8,83.8,Persistencia del ultimo valor oficial (2025),Tendencia lineal OLS 2015-2025,Proyeccion exploratoria
+2026,La Libertad,87.0,86.1,Persistencia del ultimo valor oficial (2025),Tendencia lineal OLS 2015-2025,Proyeccion exploratoria
+2027,La Libertad,87.0,86.0,Persistencia del ultimo valor oficial (2025),Tendencia lineal OLS 2015-2025,Proyeccion exploratoria
+2026,Lambayeque,86.0,81.7,Persistencia del ultimo valor oficial (2025),Tendencia lineal OLS 2015-2025,Proyeccion exploratoria
+2027,Lambayeque,86.0,81.0,Persistencia del ultimo valor oficial (2025),Tendencia lineal OLS 2015-2025,Proyeccion exploratoria
+2026,Lima Metropolitana,85.5,87.3,Persistencia del ultimo valor oficial (2025),Tendencia lineal OLS 2015-2025,Proyeccion exploratoria
+2027,Lima Metropolitana,85.5,87.0,Persistencia del ultimo valor oficial (2025),Tendencia lineal OLS 2015-2025,Proyeccion exploratoria
+2026,Región Lima,81.6,84.5,Persistencia del ultimo valor oficial (2025),Tendencia lineal OLS 2015-2025,Proyeccion exploratoria
+2027,Región Lima,81.6,84.0,Persistencia del ultimo valor oficial (2025),Tendencia lineal OLS 2015-2025,Proyeccion exploratoria
+2026,Loreto,83.0,80.3,Persistencia del ultimo valor oficial (2025),Tendencia lineal OLS 2015-2025,Proyeccion exploratoria
+2027,Loreto,83.0,80.3,Persistencia del ultimo valor oficial (2025),Tendencia lineal OLS 2015-2025,Proyeccion exploratoria
+2026,Madre de Dios,87.6,89.5,Persistencia del ultimo valor oficial (2025),Tendencia lineal OLS 2015-2025,Proyeccion exploratoria
+2027,Madre de Dios,87.6,89.2,Persistencia del ultimo valor oficial (2025),Tendencia lineal OLS 2015-2025,Proyeccion exploratoria
+2026,Moquegua,75.6,70.7,Persistencia del ultimo valor oficial (2025),Tendencia lineal OLS 2015-2025,Proyeccion exploratoria
+2027,Moquegua,75.6,70.0,Persistencia del ultimo valor oficial (2025),Tendencia lineal OLS 2015-2025,Proyeccion exploratoria
+2026,Pasco,69.3,66.7,Persistencia del ultimo valor oficial (2025),Tendencia lineal OLS 2015-2025,Proyeccion exploratoria
+2027,Pasco,69.3,65.2,Persistencia del ultimo valor oficial (2025),Tendencia lineal OLS 2015-2025,Proyeccion exploratoria
+2026,Piura,83.7,77.9,Persistencia del ultimo valor oficial (2025),Tendencia lineal OLS 2015-2025,Proyeccion exploratoria
+2027,Piura,83.7,77.3,Persistencia del ultimo valor oficial (2025),Tendencia lineal OLS 2015-2025,Proyeccion exploratoria
+2026,Prov. Const. del Callao,86.0,86.7,Persistencia del ultimo valor oficial (2025),Tendencia lineal OLS 2015-2025,Proyeccion exploratoria
+2027,Prov. Const. del Callao,86.0,86.3,Persistencia del ultimo valor oficial (2025),Tendencia lineal OLS 2015-2025,Proyeccion exploratoria
+2026,Puno,90.0,86.1,Persistencia del ultimo valor oficial (2025),Tendencia lineal OLS 2015-2025,Proyeccion exploratoria
+2027,Puno,90.0,85.8,Persistencia del ultimo valor oficial (2025),Tendencia lineal OLS 2015-2025,Proyeccion exploratoria
+2026,San Martín,75.5,66.6,Persistencia del ultimo valor oficial (2025),Tendencia lineal OLS 2015-2025,Proyeccion exploratoria
+2027,San Martín,75.5,66.0,Persistencia del ultimo valor oficial (2025),Tendencia lineal OLS 2015-2025,Proyeccion exploratoria
+2026,Tacna,89.2,87.1,Persistencia del ultimo valor oficial (2025),Tendencia lineal OLS 2015-2025,Proyeccion exploratoria
+2027,Tacna,89.2,86.6,Persistencia del ultimo valor oficial (2025),Tendencia lineal OLS 2015-2025,Proyeccion exploratoria
+2026,Tumbes,69.7,60.9,Persistencia del ultimo valor oficial (2025),Tendencia lineal OLS 2015-2025,Proyeccion exploratoria
+2027,Tumbes,69.7,60.7,Persistencia del ultimo valor oficial (2025),Tendencia lineal OLS 2015-2025,Proyeccion exploratoria
+2026,Ucayali,95.4,95.2,Persistencia del ultimo valor oficial (2025),Tendencia lineal OLS 2015-2025,Proyeccion exploratoria
+2027,Ucayali,95.4,95.8,Persistencia del ultimo valor oficial (2025),Tendencia lineal OLS 2015-2025,Proyeccion exploratoria
+2026,Nacional urbano,84.4,83.1,Persistencia del ultimo valor oficial (2025),Tendencia lineal OLS 2015-2025,Proyeccion exploratoria
+2027,Nacional urbano,84.4,82.6,Persistencia del ultimo valor oficial (2025),Tendencia lineal OLS 2015-2025,Proyeccion exploratoria

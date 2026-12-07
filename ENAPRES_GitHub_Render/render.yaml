@@ -1,0 +1,7 @@
+services:
+  - type: web
+    name: enapres-alertavecinal
+    runtime: static
+    buildCommand: echo "Sitio estatico listo"
+    staticPublishPath: .
+    autoDeployTrigger: commit
